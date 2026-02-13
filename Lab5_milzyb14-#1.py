@@ -21,7 +21,7 @@ die_2 =random.randint(1,6)
 
 total = die_1 + die_2
 
-print(die_1, die_2, "Total:", total)
+print("Die 1:", die_1, "\nDie 2:", die_2, "\nTotal:", total)
 
 if total == 2:
     term = "Snake Eyes"

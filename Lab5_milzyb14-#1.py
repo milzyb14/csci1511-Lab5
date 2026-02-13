@@ -21,8 +21,8 @@ print("Welcome to the dice roller!")
 
 die_1 = random.randint(1,6) 
 die_2 =random.randint(1,6)
-
-print(die_1, die_2,)
+total = die_1 + die_2
+print(die_1, die_2, "Total:", total)
 
 if die_1 == 1 and die_2 == 1:
     term = "Snake Eyes"

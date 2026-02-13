@@ -19,7 +19,6 @@ print("Welcome to the dice roller!")
 #print("Press enter to roll the dice!")
 #print("The dice will keep rolling until you hit ESC")
 
-
 die_1 = random.randint(1,6) 
 die_2 =random.randint(1,6)
 

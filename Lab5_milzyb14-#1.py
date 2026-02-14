@@ -14,7 +14,7 @@ import random
 
 
 
-print("Welcome to the dice roller!")
+print("Welcome to the dice roller\n")
 
 die_1 = random.randint(1,6) 
 die_2 =random.randint(1,6)
@@ -46,7 +46,7 @@ elif total == 11:
 elif total == 12:
     term = "Boxcars"
 
-print("Term:", term)
+print("\nTerm:", term)
 
 
 

@@ -27,19 +27,21 @@ if total == 2:
     term = "Snake Eyes"
 elif total == 3:
     term = "Ace Caught a Deuce"
-elif total == 4:
+elif die_1 == 2 and die_2 == 2:
     term = "Little Joe from Kokomo"
-elif total == 5:
+elif die_1 == 1 and die_2 == 4 or die_1 == 4 and die_2 == 1:
     term = "Little Phoebe"
-elif total == 6:
+elif die_1 == 3 and die_2 == 3:
     term = "Jimmy Hicks from the Sticks"
 elif total == 7:
     term = "Six Ace"
-elif total == 8:
+elif die_1 == 4 and die_2 == 4:
     term = "Eighter from Decatur"
-elif total == 9:
+elif die_1 == 3 and die_2 == 6 or die_1 == 6 and die_2 ==3:
     term = "Nina from Pasadena"
-elif total == 10:
+elif die_1 == 4 and die_2 == 5 or die_1 == 5 and die_2 == 4:
+    term = "Nina from Pasadena"
+elif die_1 ==5 and die_2 ==5:
     term = "Puppy Paws"
 elif total == 11:
     term = "Six Five no Jive"

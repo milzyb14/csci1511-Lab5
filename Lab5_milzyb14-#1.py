@@ -18,14 +18,12 @@ print("Welcome to The Dice Roller!\n")
 player = input("Press enter to roll or type 'quit' to exit: ")
 while player.lower() != "quit":
 
-    
     die_1 = random.randint(1,6) 
     die_2 = random.randint(1,6)
 
     total = die_1 + die_2
 
     print("Die 1:", die_1, "\nDie 2:", die_2, "\nTotal:", total)
-
 
     if total == 2:
         term = "Snake Eyes"
